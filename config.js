@@ -1,3 +1,3 @@
-export const SUPABASE_URL = "നിങ്ങളുടെ_SUPABASE_URL";
+export const SUPABASE_URL = "https://mzknqfsldokuqisiruba.supabase.co";
 
-export const SUPABASE_ANON_KEY = "നിങ്ങളുടെ_PUBLISHABLE_KEY";
+export const SUPABASE_ANON_KEY = "sb_publishable_FWfHFbWIPdV0JoorzIa6kw_5-yT_juU";
